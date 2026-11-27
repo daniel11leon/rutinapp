@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#a3e635">
+  <meta name="description" content="RutinApp: controla tus ejercicios, logros y progreso.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="RutinApp">
+  <title>RutinApp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">💪</span> RutinApp</div>
+    <div id="syncBadge" class="sync-badge" hidden></div>
+  </header>
+
+  <main id="view" aria-live="polite"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Navegación">
+    <button data-tab="hoy"><span>🏠</span>Hoy</button>
+    <button data-tab="ejercicios"><span>🏋️</span>Ejercicios</button>
+    <button data-tab="logros"><span>🏆</span>Logros</button>
+    <button data-tab="progreso"><span>📈</span>Progreso</button>
+    <button data-tab="perfil"><span>👤</span>Perfil</button>
+  </nav>
+
+  <div id="modalRoot"></div>
+  <div id="timerRoot" class="timer-root" hidden></div>
+  <div id="toastRoot" class="toast-root"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="js/logic.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
